@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@babel/runtime": "^7.1.5",
-    "meteor-node-stubs": "^0.4.1",
+    "meteor-node-stubs": "^1.2.26",
     "numeral": "^2.0.6",
     "react": "^16.8.4",
     "react-dom": "^16.8.4",
